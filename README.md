@@ -269,6 +269,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
@@ -281,6 +282,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -291,6 +293,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -304,5 +307,6 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 <!---LeetCode Topics End-->
