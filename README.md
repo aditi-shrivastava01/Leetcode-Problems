@@ -54,6 +54,7 @@
 | ------- |
 | [0409-longest-palindrome](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0409-longest-palindrome) |
 | [0881-boats-to-save-people](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0881-boats-to-save-people) |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Sorting
 |  |
@@ -197,6 +198,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0191-number-of-1-bits) |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 ## Brainteaser
 |  |
 | ------- |
@@ -271,6 +273,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
@@ -286,6 +289,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -313,6 +317,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 ## String Matching
@@ -323,4 +328,8 @@
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/aditi-shrivastava01/Leetcode-Problems/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
